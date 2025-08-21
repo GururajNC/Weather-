@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <main>
+        <form>
+            <input type="text"  id="searchvalue" >
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+
+        <section class="result">
+        <figure class="city">
+            <figcaption >United States</figcaption>
+            <img src="https://flagsapi.com/US/flat/64.png">
+        </figure>
+        <figure class="temperature">
+            <img src="https://openweathermap.org/img/wn/10d@4x.png">
+            <figcaption >
+                <span id="temp">18.56</span>
+                <sup style="font-size: 30px;">o</sup>
+            </figcaption>
+        </figure>
+
+        <p class="description"> overcast description</p>
+        <ul>
+            <li>
+                <span>clouds </span>
+                <i class="fa-solid fa-cloud"></i>
+                <span id="clouds">99%</span>
+            </li>
+            
+            <li>
+                <span>humidity</span>
+                <i class="fa-solid fa-droplet"></i>
+                <span id="humidity">53%</span>
+            </li>
+            
+            <li>
+                <span>pressure </span>
+                <i class="fa-solid fa-gauge"></i>
+                <span id="pressure">1018%</span>
+            </li>
+        </ul>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
